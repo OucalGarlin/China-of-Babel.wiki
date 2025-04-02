@@ -7,7 +7,7 @@
 ## Lost and Forgotton
 死海卷轴 设置菜单翻译（施工中）
 ## Lazy Mattpack
-死海卷轴 设置菜单翻译（施工中）
+[Lazy Mattpack 菜单翻译](https://github.com/OucalGarlin/China-of-Babel/wiki/Lazy-Mattpack-%E8%8F%9C%E5%8D%95%E7%BF%BB%E8%AF%91)
 ## Kicks and Giggles
 死海卷轴 设置菜单翻译（施工中）
 ## Furtherance
