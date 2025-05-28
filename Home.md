@@ -14,3 +14,5 @@
 [模组设置菜单 翻译](https://github.com/OucalGarlin/China-of-Babel/wiki/Furtherance-%E6%A8%A1%E7%BB%84%E8%AE%BE%E7%BD%AE%E8%8F%9C%E5%8D%95-%E7%BF%BB%E8%AF%91)
 ## Battle Fantasy
 [Battle Fantasy Mod 战争幻想 死海卷轴设置菜单翻译](https://github.com/OucalGarlin/China-of-Babel/wiki/Battle-Fantasy-Mod-%E6%88%98%E4%BA%89%E5%B9%BB%E6%83%B3-%E6%AD%BB%E6%B5%B7%E5%8D%B7%E8%BD%B4%E8%AE%BE%E7%BD%AE%E8%8F%9C%E5%8D%95%E7%BF%BB%E8%AF%91)
+## Eclipsed
+[模组设置菜单 翻译](https://github.com/OucalGarlin/China-of-Babel/wiki/%E6%97%A5%E8%9A%80-%E6%A8%A1%E7%BB%84%E8%AE%BE%E7%BD%AE%E8%8F%9C%E5%8D%95)
